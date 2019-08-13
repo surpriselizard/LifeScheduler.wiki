@@ -6,7 +6,7 @@ TODO:
 * Deleting a Reminder [ ]
 * Editing a Reminder [ ]
 
-* Reminder Database [ ]
+* Reminder Database [X]
 
 * Displaying a Single Reminder [ ]
 * Displaying a Week Ahead [ ]
