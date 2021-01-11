@@ -1,5 +1,7 @@
 Welcome to the ReminderProjectWPF wiki!
 
+WARNING THIS PROJECT HAS BEEN ABANDONED
+
 TODO:
 
 * Adding a Reminder [ ]
